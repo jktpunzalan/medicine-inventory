@@ -1,0 +1,63 @@
+/* FORCE REMOVE PAGINATION ARROWS - AGGRESSIVE OVERRIDE */
+.pagination .page-link {
+    font-size: 14px !important;
+    padding: 0.375rem 0.75rem !important;
+    line-height: 1.5 !important;
+    max-width: 50px !important;
+    max-height: 40px !important;
+    overflow: hidden !important;
+}
+
+/* Hide ALL SVGs, icons, and images in pagination */
+.pagination svg,
+.pagination img,
+.pagination i,
+.pagination .bi,
+.pagination [class*="icon"] {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* Remove any pseudo-elements */
+.pagination .page-link::before,
+.pagination .page-link::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Force text-only display */
+.pagination .page-item {
+    max-width: 50px !important;
+}
+
+/* Hide first and last page items if they contain arrows */
+.pagination .page-item:first-child .page-link:empty,
+.pagination .page-item:last-child .page-link:empty {
+    display: none !important;
+}
+
+/* Make sure arrows are completely invisible */
+.pagination .page-link[aria-label*="previous"],
+.pagination .page-link[aria-label*="next"],
+.pagination .page-link[rel="prev"],
+.pagination .page-link[rel="next"] {
+    font-size: 0 !important;
+    width: 0 !important;
+    height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    display: none !important;
+}
+
+/* Hover effects for clickable rows */
+.hover-row:hover {
+    background-color: rgba(0, 123, 255, 0.1) !important;
+    transform: scale(1.01);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
